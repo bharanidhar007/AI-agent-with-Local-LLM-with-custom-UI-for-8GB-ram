@@ -19,5 +19,3 @@ class ModelManager:
         self.host = OLLAMA_HOST
 
         self.current_model = DEFAULT_MODEL
-
-    # --------------------------------------------------
