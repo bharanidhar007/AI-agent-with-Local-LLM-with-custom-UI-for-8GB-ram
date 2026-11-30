@@ -69,15 +69,4 @@ class HistoryManager:
 
         ) as f:
 
-            json.dump(
-
-                data,
-
-                f,
-
-                indent=4,
-
-                ensure_ascii=False
-
-            )
-
+          
