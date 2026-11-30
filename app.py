@@ -37,6 +37,8 @@ def main():
 
     app.mainloop()
 
+def entry():
+ return 1
   
 
    
