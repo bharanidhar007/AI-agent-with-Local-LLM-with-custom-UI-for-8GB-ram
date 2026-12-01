@@ -71,7 +71,3 @@ class SettingsManager:
         self.file = Path(SETTINGS_FILE)
 
         self.settings = DEFAULT_SETTINGS.copy()
-
-        self.load()
-
-    # ------------------------------------------------
