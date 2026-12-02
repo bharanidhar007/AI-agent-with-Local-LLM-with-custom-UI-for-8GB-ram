@@ -17,5 +17,3 @@ class ModelManager:
     def __init__(self):
 
         self.host = OLLAMA_HOST
-
-        self.current_model = DEFAULT_MODEL
