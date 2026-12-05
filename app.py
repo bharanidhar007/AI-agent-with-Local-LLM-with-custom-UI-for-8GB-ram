@@ -36,9 +36,3 @@ def main():
     app = LocalGPTApp()
 
     app.mainloop()
-
-def entry():
- return 1
-  
-
-   
