@@ -65,9 +65,3 @@ class SettingsManager:
     """
     Handles application settings.
     """
-
-    def __init__(self):
-
-        self.file = Path(SETTINGS_FILE)
-
-        self.settings = DEFAULT_SETTINGS.copy()
