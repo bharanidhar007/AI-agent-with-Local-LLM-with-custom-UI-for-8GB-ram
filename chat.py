@@ -35,10 +35,6 @@ class ChatEngine:
 
     # --------------------------------------------------
 
-    def set_model(self, model):
-
-        self.model = model
-
     def add_assistant_message(self, text):
 
         self.messages.append(
