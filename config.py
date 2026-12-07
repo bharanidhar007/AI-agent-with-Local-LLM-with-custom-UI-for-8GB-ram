@@ -89,6 +89,3 @@ SETTINGS_FILE = ROOT_DIR / "settings.json"
 
 CHAT_INDEX = CHAT_DIR / "index.json"
 
-APP_LOG = LOG_DIR / "app.log"
-
-DEFAULT_BACKGROUND = BACKGROUND_DIR / "default.jpg"
