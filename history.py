@@ -59,14 +59,5 @@ class HistoryManager:
 
         data["updated"] = datetime.now().isoformat()
 
-        with open(
-
-            self.chat_file(chat_id),
-
-            "w",
-
-            encoding="utf-8"
-
-        ) as f:
-
+       
           
