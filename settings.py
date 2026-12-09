@@ -59,9 +59,3 @@ DEFAULT_SETTINGS = {
     "typing_indicator": True
 
 }
-
-
-class SettingsManager:
-    """
-    Handles application settings.
-    """
