@@ -7,4 +7,4 @@
 
 import requests
 
-class ModelManager:
+
