@@ -39,8 +39,7 @@ class ChatEngine:
 
         self.messages.append(
             {
-                "role": "assistant",
-                "content": text
+                "role": "assistant"
             }
         )
 
