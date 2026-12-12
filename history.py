@@ -57,7 +57,5 @@ class HistoryManager:
 
     ):
 
-        data["updated"] = datetime.now().isoformat()
-
        
           
