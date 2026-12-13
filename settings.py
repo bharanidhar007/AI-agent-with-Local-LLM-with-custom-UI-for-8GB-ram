@@ -56,6 +56,5 @@ DEFAULT_SETTINGS = {
 
     "animations": True,
 
-    "typing_indicator": True
 
 }
