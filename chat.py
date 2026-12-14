@@ -29,7 +29,7 @@ class ChatEngine:
 
         self.model = DEFAULT_MODEL
 
-        self.messages = []
+        
 
         self.stop_requested = False
 
