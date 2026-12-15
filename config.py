@@ -11,7 +11,6 @@ from pathlib import Path
 # Application
 # ====================================================
 
-APP_NAME = "LocalGPT"
 
 APP_VERSION = "1.0.0"
 
