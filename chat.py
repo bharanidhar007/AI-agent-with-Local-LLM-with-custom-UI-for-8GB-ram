@@ -29,10 +29,6 @@ class ChatEngine:
 
         self.model = DEFAULT_MODEL
 
-        
-
-        self.stop_requested = False
-
     # --------------------------------------------------
 
     def add_assistant_message(self, text):
