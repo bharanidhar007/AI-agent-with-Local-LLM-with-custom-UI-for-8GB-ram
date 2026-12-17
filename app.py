@@ -28,5 +28,3 @@ def main():
     configure_app()
 
     app = LocalGPTApp()
-
-    app.mainloop()
