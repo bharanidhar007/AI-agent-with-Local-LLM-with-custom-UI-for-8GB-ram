@@ -86,5 +86,4 @@ CONFIG_FILE = ROOT_DIR / "config.json"
 
 SETTINGS_FILE = ROOT_DIR / "settings.json"
 
-CHAT_INDEX = CHAT_DIR / "index.json"
 
