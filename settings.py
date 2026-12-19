@@ -50,11 +50,5 @@ DEFAULT_SETTINGS = {
 
     "auto_scroll": True,
 
-    # -------------------------
-    # Misc
-    # -------------------------
-
-    "animations": True,
-
 
 }
