@@ -48,7 +48,5 @@ DEFAULT_SETTINGS = {
 
     "save_history": True,
 
-    "auto_scroll": True,
-
 
 }
