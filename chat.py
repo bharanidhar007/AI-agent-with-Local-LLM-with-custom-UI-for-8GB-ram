@@ -6,11 +6,6 @@ LocalGPT Chat Engine
 Handles:
 • Chat History
 • Streaming Responses
-• Ollama Communication
-• Stop Generation
-
-====================================================
-"""
 
 import json
 import requests
