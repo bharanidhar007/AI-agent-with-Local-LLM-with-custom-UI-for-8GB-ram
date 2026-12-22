@@ -26,5 +26,3 @@ def main():
     """
 
     configure_app()
-
-    app = LocalGPTApp()
