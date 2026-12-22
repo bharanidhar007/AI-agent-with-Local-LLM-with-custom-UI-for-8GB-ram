@@ -84,6 +84,4 @@ LOG_DIR = ROOT_DIR / "logs"
 
 CONFIG_FILE = ROOT_DIR / "config.json"
 
-SETTINGS_FILE = ROOT_DIR / "settings.json"
-
 
