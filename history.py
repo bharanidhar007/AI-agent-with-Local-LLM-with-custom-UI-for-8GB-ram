@@ -17,7 +17,6 @@ Handles:
 import json
 import uuid
 from pathlib import Path
-from datetime import datetime
 
 from config import CHAT_DIR
 
