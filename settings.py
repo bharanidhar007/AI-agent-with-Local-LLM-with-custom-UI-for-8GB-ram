@@ -43,9 +43,6 @@ DEFAULT_SETTINGS = {
     # -------------------------
 
     "model": "qwen2.5-coder:3b",
-
-    "stream_response": True,
-
     "save_history": True,
 
 
