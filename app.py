@@ -24,5 +24,3 @@ def main():
     """
     Application Entry Point
     """
-
-    configure_app()
