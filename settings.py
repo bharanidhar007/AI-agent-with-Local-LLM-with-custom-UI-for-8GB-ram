@@ -43,7 +43,4 @@ DEFAULT_SETTINGS = {
     # -------------------------
 
     "model": "qwen2.5-coder:3b",
-    "save_history": True,
-
-
 }
