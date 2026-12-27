@@ -73,8 +73,6 @@ BACKGROUND_DIR = ASSETS_DIR / "backgrounds"
 
 CHAT_DIR = ROOT_DIR / "chats"
 
-CACHE_DIR = ROOT_DIR / "cache"
-
 LOG_DIR = ROOT_DIR / "logs"
 
 
