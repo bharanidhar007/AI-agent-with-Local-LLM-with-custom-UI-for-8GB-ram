@@ -1,6 +1,5 @@
 """
-====================================================
- LocalGPT
+
 ----------------------------------------------------
 Main entry point of the application.
 Starts the CustomTkinter UI.
