@@ -9,7 +9,7 @@ Handles:
 • Load chats
 • Delete chats
 • Rename chats
-• List chats
+
 
 ====================================================
 """
