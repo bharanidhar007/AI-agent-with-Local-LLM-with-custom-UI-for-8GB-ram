@@ -24,7 +24,7 @@ DEFAULT_SETTINGS = {
 
     "font_color": "white",
 
-    "font_size": 14,
+
 
     # -------------------------
     # Background
