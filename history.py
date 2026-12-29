@@ -8,8 +8,6 @@ Handles:
 • Save chats
 • Load chats
 • Delete chats
-• Rename chats
-
 
 ====================================================
 """
