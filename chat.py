@@ -1,6 +1,5 @@
 
 Handles:
-• Chat History
 • Streaming Responses
 
 import json
