@@ -8,9 +8,6 @@ Starts the CustomTkinter UI.
 
 
 def configure_app():
-    """
-    Configure global appearance settings.
-    """
 
     # Themes:
     # "blue"
