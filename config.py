@@ -20,8 +20,6 @@ WINDOW_HEIGHT = 900
 
 MIN_WIDTH = 1200
 
-MIN_HEIGHT = 700
-
 
 # ====================================================
 # Appearance
